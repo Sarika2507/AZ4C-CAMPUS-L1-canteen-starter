@@ -187,7 +187,7 @@ I also used SQLite queries to analyze category revenue, student spending, unorde
 - Consider weather and student attendance to improve demand predictions.
 - Experiment with additional forecasting techniques and more historical data.
 - Develop a simple dashboard to display sales trends and cooking recommendations.
-- Add the optional FastAPI endpoints to make the analysis accessible through a web API.
+- Extend the API with additional endpoints for historical sales trends and forecast results.
 
 ### 4. How I used AI tools
 

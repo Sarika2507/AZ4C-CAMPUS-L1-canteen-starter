@@ -3,7 +3,7 @@
 
 ## 1. What I noticed in the data
 
-The dataset contains approximately 8–10 weeks of canteen orders. After cleaning, 4,715 valid orders remained from 5,353 raw records.
+The dataset contains the period from 2026-07-09 to 2026-09-16 of canteen orders. After cleaning, 4,715 valid orders remained from 5,353 raw records.
 
 The total revenue from the cleaned orders was ₹316,046.
 
