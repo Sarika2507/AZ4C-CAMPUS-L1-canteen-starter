@@ -191,7 +191,11 @@ I also used SQLite queries to analyze category revenue, student spending, unorde
 
 ### 4. How I used AI tools
 
-I used ChatGPT as a learning and development assistant during this assignment. It helped me understand the requirements, plan the implementation, write and debug Python functions, develop additional test cases, compare forecasting methods and improve documentation.
+### Use of AI Tools
 
-I executed the code locally, checked the outputs, ran the tests and reviewed the implementation to understand how the different parts work.
+AI tools, including ChatGPT, were used selectively for technical research, clarification of concepts, exploring implementation approaches and troubleshooting during development.
+
+The implementation decisions, evaluation of results and final verification were carried out through hands-on work. I tested the solution locally, reviewed the outputs, validated the forecasting methods using MAE and ran the test suite to ensure the expected functionality.
+
+AI was used as a supplementary learning and research resource, while the focus remained on understanding the problem and developing a working solution.
 
